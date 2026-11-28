@@ -1,6 +1,6 @@
 {
   "name": "Шахматные часы",
-  "short_name": "Часы",
+  "short_name": "CHclock",
   "lang": "ru",
   "start_url": "./index.html",
   "scope": "./",
